@@ -43,10 +43,10 @@ weight files have different names and do not collide. The command-line entry poi
 ## Install
 
 ```bash
-pip install "cellpose3 @ git+https://github.com/cheeseman-lab/cellpose3@v3.1.0"
+pip install "cellpose3 @ git+https://github.com/cheeseman-lab/cellpose3@v3.1.0.post1"
 ```
 
-Cellpose 3.1.0 requires `numpy<2.1`; this package keeps that requirement.
+Cellpose 3.1.0 declares `numpy<2.1`. This package lifts that cap from `3.1.0.post1` on, so it installs next to newer numpy; the Cellpose code is unchanged.
 
 ## Credit and license
 

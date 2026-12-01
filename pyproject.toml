@@ -5,7 +5,7 @@ backend-path = ["backend"]
 
 [project]
 name = "cellpose3"
-version = "3.1.0"
+version = "3.1.0.post1"
 description = "Cellpose 3.1.0, unmodified except for its import name, so it can be installed next to Cellpose 4"
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -20,7 +20,7 @@ classifiers = [
   "Operating System :: OS Independent",
 ]
 dependencies = [
-  "numpy>=1.20.0,<2.1",
+  "numpy>=1.20.0",
   "scipy",
   "natsort",
   "tifffile",
