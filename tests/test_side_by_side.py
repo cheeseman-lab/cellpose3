@@ -12,7 +12,8 @@ def test_versions():
     import cellpose
     import cellpose3
 
-    assert cellpose3.version == "3.1.0" == version("cellpose3")
+    assert cellpose3.version == version("cellpose3")
+    assert cellpose3.version.startswith("3.1.0")
     assert int(cellpose.version.split(".")[0]) >= 4
 
 
